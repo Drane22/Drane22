@@ -40,13 +40,9 @@
 <p><b>A pocket music player that feels like it was designed on purpose.</b></p>
 <p>A replacement touchscreen interface for the HiBy R1 and R3 Pro II, built on LVGL as a fork of Sonix Player. It has album-tinted lockscreens, level meters (bars, VU dials, or a 10-band spectrum), lyrics, Last.fm and ListenBrainz scrobbling, battery-saving power modes, and over-the-air updates from this repo.</p>
 
-<table>
-  <tr>
-    <td width="33%" align="center" valign="top"><img src="https://raw.githubusercontent.com/Drane22/Ribbon-UI/main/previews/atelier/ribbon/now-playing-r1.png" width="100%" alt="Ribbon UI Now Playing screen over a dithered sunset background" /><br /><sub><b>Now Playing</b></sub></td>
-    <td width="33%" align="center" valign="top"><img src="https://raw.githubusercontent.com/Drane22/Ribbon-UI/main/previews/atelier/ribbon/level-meter-dials-r1.png" width="100%" alt="Ribbon UI Now Playing with twin VU needle dials over the album sleeve" /><br /><sub><b>Level meter · Dials</b></sub></td>
-    <td width="33%" align="center" valign="top"><img src="https://raw.githubusercontent.com/Drane22/Ribbon-UI/main/previews/atelier/ribbon/lockscreen-album-r3pii.png" width="100%" alt="Ribbon UI lockscreen over a blurred pink album background on the R3 Pro II" /><br /><sub><b>Album lockscreen</b></sub></td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/Drane22/Ribbon-UI"><img src="https://raw.githubusercontent.com/Drane22/Ribbon-UI/main/previews/atelier/ribbon/startup-mark.gif" width="360" alt="Ribbon UI start-up: a ribbon of colourful dots fills with boot progress, the dot-matrix word RIBBON blinks in, then Home appears" /></a>
+</p>
 
 <p><code>C</code> <code>LVGL</code> <code>Embedded Linux</code> <code>Audio</code> &nbsp;·&nbsp; <a href="https://github.com/Drane22/Ribbon-UI/releases"><b>LATEST RELEASE ↗</b></a> &nbsp;·&nbsp; <a href="https://github.com/Drane22/Ribbon-UI">SOURCE CODE ↗</a></p>
 
