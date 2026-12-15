@@ -11,7 +11,7 @@
   <h3>Making useful things feel a little more extraordinary.</h3>
   <p>
     Hey, I'm <b>Lenard</b> — I build creative digital experiences, practical web tools,<br />
-    and the occasional hardware experiment.
+    and the occasional pocket-sized hardware interface.
   </p>
   <p>
     <img src="https://img.shields.io/badge/CREATIVE_DEVELOPMENT-0D1117?style=flat-square&amp;labelColor=0D1117&amp;color=A3E635" alt="Creative development" />
@@ -23,6 +23,7 @@
     <a href="https://articol-lime.vercel.app"><img src="https://img.shields.io/badge/EXPLORE_ARTICOL-ACEC68?style=for-the-badge&amp;logo=vercel&amp;logoColor=111827" alt="Explore Articol" /></a>
     <a href="https://urbanscan-omega.vercel.app/"><img src="https://img.shields.io/badge/TRY_URBANSCAN-E9F4E4?style=for-the-badge&amp;logo=vercel&amp;logoColor=111827" alt="Try UrbanScan" /></a>
     <a href="https://mythkin-eta.vercel.app/"><img src="https://img.shields.io/badge/SUMMON_MYTHKIN-C5A4FF?style=for-the-badge&amp;logo=vercel&amp;logoColor=111827" alt="Summon your Mythkin" /></a>
+    <a href="https://lenardcorporal.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-D3FC85?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=111827" alt="Visit Lenard's portfolio" /></a>
     <a href="https://github.com/Drane22?tab=repositories"><img src="https://img.shields.io/badge/ALL_PROJECTS-1B2620?style=for-the-badge&amp;logo=github&amp;logoColor=D3FC85" alt="Browse all GitHub projects" /></a>
   </p>
   <p><img src="https://komarev.com/ghpvc/?username=Drane22&amp;label=PROFILE+VIEWS&amp;color=a3e635&amp;style=flat-square" alt="Profile views (page hits, not unique visitors)" /></p>
@@ -32,59 +33,64 @@
 
 ### 01 / The work
 
-<p>Three projects that say a lot about how I like to build: start with an unusual idea, then turn it into something people can actually use.</p>
+<p>Start with an unusual idea, then turn it into something people can actually use. Here's the gallery.</p>
+
+<sup>LATEST / RIBBON UI · AUDIO PLAYER × EMBEDDED INTERFACE</sup>
+<h2><a href="https://github.com/Drane22/Ribbon-UI">RIBBON UI ↗</a></h2>
+<p><b>A pocket music player that feels like it was designed on purpose.</b></p>
+<p>A replacement touchscreen interface for the HiBy R1 and R3 Pro II, built on LVGL as a fork of Sonix Player. It has album-tinted lockscreens, level meters (bars, VU dials, or a 10-band spectrum), lyrics, Last.fm and ListenBrainz scrobbling, battery-saving power modes, and over-the-air updates from this repo.</p>
 
 <table>
   <tr>
-    <td width="62%" valign="top">
-      <sup>FEATURED PROJECT / 001 · MUSIC × VISUAL SEARCH</sup>
-      <h2><a href="https://github.com/Drane22/Articol">ARTICOL ↗</a></h2>
+    <td width="33%" align="center" valign="top"><img src="https://raw.githubusercontent.com/Drane22/Ribbon-UI/main/previews/atelier/ribbon/now-playing-r1.png" width="100%" alt="Ribbon UI Now Playing screen over a dithered sunset background" /><br /><sub><b>Now Playing</b></sub></td>
+    <td width="33%" align="center" valign="top"><img src="https://raw.githubusercontent.com/Drane22/Ribbon-UI/main/previews/atelier/ribbon/level-meter-dials-r1.png" width="100%" alt="Ribbon UI Now Playing with twin VU needle dials over the album sleeve" /><br /><sub><b>Level meter · Dials</b></sub></td>
+    <td width="33%" align="center" valign="top"><img src="https://raw.githubusercontent.com/Drane22/Ribbon-UI/main/previews/atelier/ribbon/lockscreen-album-r3pii.png" width="100%" alt="Ribbon UI lockscreen over a blurred pink album background on the R3 Pro II" /><br /><sub><b>Album lockscreen</b></sub></td>
+  </tr>
+</table>
+
+<p><code>C</code> <code>LVGL</code> <code>Embedded Linux</code> <code>Audio</code> &nbsp;·&nbsp; <a href="https://github.com/Drane22/Ribbon-UI/releases"><b>LATEST RELEASE ↗</b></a> &nbsp;·&nbsp; <a href="https://github.com/Drane22/Ribbon-UI">SOURCE CODE ↗</a></p>
+
+<br />
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://articol-lime.vercel.app"><img src="https://lenardcorporal.vercel.app/projects/articol/cover.png" width="100%" alt="Articol cover: album artwork arranged by visual similarity" /></a>
+      <sup>001 · MUSIC × VISUAL SEARCH</sup>
+      <h3><a href="https://github.com/Drane22/Articol">ARTICOL ↗</a></h3>
       <p><b>Find records by the way they look.</b></p>
-      <p>A different kind of music discovery tool. Articol looks at album artwork through color palettes, composition, typography, and visual embeddings — so visual resemblance can lead the search, instead of genre alone.</p>
+      <p>Music discovery led by album artwork: color palettes, composition, typography and visual embeddings, so visual resemblance can drive the search instead of genre alone.</p>
       <p><code>Next.js</code> <code>TypeScript</code> <code>CLIP</code> <code>Supabase</code></p>
-      <p><a href="https://articol-lime.vercel.app"><b>LIVE EXPERIENCE ↗</b></a> &nbsp;·&nbsp; <a href="https://github.com/Drane22/Articol">SOURCE CODE ↗</a></p>
+      <p><a href="https://articol-lime.vercel.app"><b>LIVE ↗</b></a> &nbsp;·&nbsp; <a href="https://github.com/Drane22/Articol">SOURCE ↗</a></p>
     </td>
-    <td width="38%" align="center" valign="middle">
-      <a href="https://articol-lime.vercel.app"><img src="https://raw.githubusercontent.com/Drane22/Articol/main/app/public/icon.png" width="155" alt="Articol project icon" /></a>
-      <p><sub>Music is visual, too.</sub></p>
-    </td>
-  </tr>
-</table>
-
-<br />
-
-<table>
-  <tr>
-    <td width="38%" align="center" valign="middle">
-      <a href="https://urbanscan-omega.vercel.app/"><img src="https://raw.githubusercontent.com/Drane22/UrbanScan/main/docs/every-qrcode-core-tree.gif" width="290" alt="UrbanScan procedural QR world animation" /></a>
-      <p><sub>One link. Many little worlds.</sub></p>
-    </td>
-    <td width="62%" valign="top">
-      <sup>FEATURED PROJECT / 002 · GENERATIVE DESIGN × WEBGPU</sup>
-      <h2><a href="https://github.com/Drane22/UrbanScan">URBANSCAN ↗</a></h2>
-      <p><b>What if a QR code could become a world?</b></p>
-      <p>UrbanScan transforms URLs into procedural visual worlds — cities, circuitry, reefs, terrain, and more — then reveals the scannable QR beneath the art. A playful blend of generative visuals, interaction design, and functional code.</p>
-      <p><code>TypeScript</code> <code>WebGPU</code> <code>QR</code> <code>Procedural 3D</code></p>
-      <p><a href="https://urbanscan-omega.vercel.app/"><b>OPEN THE STUDIO ↗</b></a> &nbsp;·&nbsp; <a href="https://github.com/Drane22/UrbanScan">SOURCE CODE ↗</a></p>
+    <td width="50%" valign="top">
+      <a href="https://urbanscan-omega.vercel.app/"><img src="https://lenardcorporal.vercel.app/projects/urbanscan/cover.png" width="100%" alt="UrbanScan cover: a QR code rendered as a procedural world" /></a>
+      <sup>002 · GENERATIVE DESIGN × WEBGPU</sup>
+      <h3><a href="https://github.com/Drane22/UrbanScan">URBANSCAN ↗</a></h3>
+      <p><b>A QR code with a world of its own.</b></p>
+      <p>Turns URLs into procedural worlds (cities, circuitry, reefs, terrain and more), then reveals the scannable QR code underneath. Choose from 14 worlds and download a PNG or SVG.</p>
+      <p><code>React</code> <code>TypeScript</code> <code>WebGPU</code> <code>QR</code></p>
+      <p><a href="https://urbanscan-omega.vercel.app/"><b>OPEN THE STUDIO ↗</b></a> &nbsp;·&nbsp; <a href="https://github.com/Drane22/UrbanScan">SOURCE ↗</a></p>
     </td>
   </tr>
-</table>
-
-<br />
-
-<table>
   <tr>
-    <td width="62%" valign="top">
-      <sup>FEATURED PROJECT / 003 · MYTHOLOGY × PROCEDURAL CREATURES</sup>
-      <h2><a href="https://github.com/Drane22/Mythkin">MYTHKIN ↗</a></h2>
+    <td width="50%" valign="top">
+      <a href="https://mythkin-eta.vercel.app/"><img src="https://raw.githubusercontent.com/Drane22/Mythkin/main/docs/screenshots/hero.png" width="100%" alt="Mythkin intro screen: 'What monster hides in your name?' above a pixel-art monster on a floating island" /></a>
+      <sup>003 · MYTHOLOGY × PROCEDURAL CREATURES</sup>
+      <h3><a href="https://github.com/Drane22/Mythkin">MYTHKIN ↗</a></h3>
       <p><b>What monster hides in your name?</b></p>
-      <p>Type a name and summon a one-of-a-kind pixel-voxel creature inspired by 14 mythological traditions. Each name generates a repeatable identity, anatomy, and rarity — brought to life with animated 3D details and shareable bestiary cards, all in your browser.</p>
-      <p><code>React</code> <code>TypeScript</code> <code>Three.js</code> <code>Procedural Generation</code></p>
-      <p><a href="https://mythkin-eta.vercel.app/"><b>SUMMON A MYTHKIN ↗</b></a> &nbsp;·&nbsp; <a href="https://github.com/Drane22/Mythkin">SOURCE CODE ↗</a></p>
+      <p>Type a name to summon a one-of-a-kind pixel-voxel creature drawn from 14 mythological traditions. Each one gets a repeatable identity, anatomy and rarity, plus a shareable bestiary card.</p>
+      <p><code>React</code> <code>TypeScript</code> <code>Three.js</code> <code>Procedural</code></p>
+      <p><a href="https://mythkin-eta.vercel.app/"><b>SUMMON ONE ↗</b></a> &nbsp;·&nbsp; <a href="https://github.com/Drane22/Mythkin">SOURCE ↗</a></p>
     </td>
-    <td width="38%" align="center" valign="middle">
-      <a href="https://mythkin-eta.vercel.app/"><img src="assets/mythkin-preview.svg" width="300" alt="Illustrated pixel creature preview for Mythkin — artwork, not an in-app screenshot" /></a>
-      <p><sub>One name. One myth. Your monster.</sub></p>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Drane22/Patient-Registration-Web-App"><img src="https://lenardcorporal.vercel.app/projects/pares/dashboard.png" width="100%" alt="PaReS patient registry dashboard" /></a>
+      <sup>004 · HEALTH TECH × WORKFLOW</sup>
+      <h3><a href="https://github.com/Drane22/Patient-Registration-Web-App">PARES ↗</a></h3>
+      <p><b>Patient registry and facility check-in.</b></p>
+      <p>Patient registration, duplicate review, facility check-ins and role-based access in one full-stack workflow. A development prototype, not a certified clinical system.</p>
+      <p><code>React</code> <code>Material UI</code> <code>Node.js</code> <code>MySQL</code></p>
+      <p><a href="https://github.com/Drane22/Patient-Registration-Web-App"><b>SOURCE ↗</b></a></p>
     </td>
   </tr>
 </table>
@@ -93,11 +99,14 @@
   <summary><b>More from the workbench ↓</b></summary>
   <br />
   <table>
-    <tr><td><b><a href="https://github.com/Drane22/Patient-Registration-Web-App">PaReS / Patient Registry</a></b></td><td>Patient registration, duplicate review, facility check-ins, and role-based access in a full-stack workflow. A development project, not a claim of legal or regulatory certification.</td></tr>
-    <tr><td><b><a href="https://github.com/Drane22/EPD-nRF5">EPD-nRF5 / Paper Companion</a></b></td><td>An English-first fork exploring a Web Bluetooth companion for Nordic e-paper displays, Spotify information, and static display layouts.</td></tr>
+    <tr>
+      <td width="30%" valign="middle"><img src="https://raw.githubusercontent.com/Drane22/EPD-nRF5/main/docs/images/dashboard.png" width="100%" alt="EPD-nRF5 English control center" /></td>
+      <td valign="middle"><b><a href="https://github.com/Drane22/EPD-nRF5">EPD-nRF5 / Paper Companion</a></b><br />An English-first fork with a Web Bluetooth companion for Nordic e-paper displays, showing Spotify info and static layouts.</td>
+    </tr>
     <tr><td><b><a href="https://github.com/Drane22/pocketkin">Pocketkin</a></b></td><td>A playful interactive-creature experiment. <a href="https://pocketkin.vercel.app">Visit ↗</a></td></tr>
     <tr><td><b><a href="https://github.com/Drane22/tbh-bot">TBH Companion</a></b></td><td>A TaskBarHero companion fork with Discord presence and automation experiments.</td></tr>
   </table>
+  <p><sub>Mobile apps and client work, such as Stampie, Drunkie and iClinicSys, are on <a href="https://lenardcorporal.vercel.app">my portfolio</a>.</sub></p>
 </details>
 
 ---
@@ -109,7 +118,7 @@
 | **Visual discovery** | Finding more human ways to navigate art, music, and media. |
 | **Procedural experiences** | Turning ordinary inputs — like URLs and names — into playful worlds and mythological creatures. |
 | **Thoughtful health tools** | Making complex data and patient workflows easier to handle responsibly. |
-| **Small hardware, big personality** | E-paper, Bluetooth, and interfaces that don't need a full-size screen. |
+| **Small hardware, big personality** | Pocket music players, e-paper and Bluetooth: interfaces that don't need a full-size screen. |
 
 > **My approach:** Make it work. Make it intuitive. Then give it a personality.
 
@@ -122,7 +131,7 @@
   <img src="https://skillicons.dev/icons?i=ts,js,python,c,react,nextjs,nodejs,express,vite,tailwind,threejs&amp;theme=dark&amp;perline=11" alt="TypeScript, JavaScript, Python, C, React, Next.js, Node.js, Express, Vite, Tailwind CSS, and Three.js" />
   <p><b>Data &amp; deployment</b></p>
   <img src="https://skillicons.dev/icons?i=postgres,mysql,supabase,git,github,vercel&amp;theme=dark&amp;perline=6" alt="PostgreSQL, MySQL, Supabase, Git, GitHub, and Vercel" />
-  <p><sub>Also playing with visual embeddings, WebGPU, Web Bluetooth, and Nordic e-paper.</sub></p>
+  <p><sub>Also playing with visual embeddings, WebGPU, LVGL, Web Bluetooth, and Nordic e-paper.</sub></p>
 </div>
 
 ---
