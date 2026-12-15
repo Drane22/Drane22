@@ -64,7 +64,7 @@
       <p><a href="https://articol-lime.vercel.app"><b>LIVE ↗</b></a> &nbsp;·&nbsp; <a href="https://github.com/Drane22/Articol">SOURCE ↗</a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://urbanscan-omega.vercel.app/"><img src="https://lenardcorporal.vercel.app/projects/urbanscan/cover.png" width="100%" alt="UrbanScan cover: a QR code rendered as a procedural world" /></a>
+      <a href="https://urbanscan-omega.vercel.app/"><img src="https://raw.githubusercontent.com/Drane22/UrbanScan/main/docs/every-qrcode-core-tree.gif" width="100%" alt="UrbanScan procedural QR world animation" /></a>
       <sup>002 · GENERATIVE DESIGN × WEBGPU</sup>
       <h3><a href="https://github.com/Drane22/UrbanScan">URBANSCAN ↗</a></h3>
       <p><b>A QR code with a world of its own.</b></p>
