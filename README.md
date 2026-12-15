@@ -71,7 +71,7 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://mythkin-eta.vercel.app/"><img src="https://raw.githubusercontent.com/Drane22/Mythkin/main/docs/screenshots/hero.png" width="100%" alt="Mythkin intro screen: 'What monster hides in your name?' above a pixel-art monster on a floating island" /></a>
+      <a href="https://mythkin-eta.vercel.app/"><img src="https://raw.githubusercontent.com/Drane22/Mythkin/main/docs/screenshots/gallery.png" width="100%" alt="Eight Mythkin monsters across rarity tiers, from Mythic to Uncommon, each on its own diorama" /></a>
       <sup>003 · MYTHOLOGY × PROCEDURAL CREATURES</sup>
       <h3><a href="https://github.com/Drane22/Mythkin">MYTHKIN ↗</a></h3>
       <p><b>What monster hides in your name?</b></p>
