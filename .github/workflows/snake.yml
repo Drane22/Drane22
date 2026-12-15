@@ -3,11 +3,13 @@ name: Generate contribution snake
 on:
   workflow_dispatch:
   schedule:
+    # Daily, UTC
     - cron: '17 3 * * *'
   push:
     branches: [main]
     paths:
-      - '.github/workflows/snake.yml'
+      - README.md
+      - .github/workflows/snake.yml
 
 permissions:
   contents: write
@@ -17,15 +19,18 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - name: Generate neon-green contribution snake SVGs
+      - name: Generate neon-green contribution snakes
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: Drane22
+          # SVGs contain contribution squares only; no private repository names.
+          # Private squares depend on GitHub's own private-contributions setting,
+          # not on the separate GitHub Stats Extended Wizard authorization.
           outputs: |
-            dist/github-snake-dark.svg?palette=github-dark&color_snake=#A3E635&color_dots=#0D1117,#203723,#436F32,#79BD45,#B7EF73
-            dist/github-snake-light.svg?palette=github-light&color_snake=#6B9F26&color_dots=#F1F7EA,#D2E9BB,#A8D782,#79B743,#447D25
+            dist/github-snake-dark.svg?palette=github-dark&color_snake=%23A3E635&color_dots=%230D1117,%23283B2B,%235B7843,%239FC55B,%23D4F98C
+            dist/github-snake-light.svg?palette=github-light&color_snake=%236B9F2B&color_dots=%23F6FAEF,%23DBEDC7,%23BDE397,%238EBD59,%234E7B30
 
-      - name: Publish SVGs to the output branch
+      - name: Publish generated SVGs to output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
